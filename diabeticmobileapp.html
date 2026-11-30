@@ -6,44 +6,44 @@
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:#edf3ef;color:#173d2e}
-.preview-stage{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px 14px 28px;gap:12px}
+.preview-stage{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:22px 14px 28px;gap:12px;overflow:auto}
 .preview-heading{text-align:center;max-width:620px}
 .preview-heading h1{font-size:22px;line-height:1.25;margin:0 0 5px;color:#124a36}
 .preview-heading p{font-size:13px;color:#64766c;margin:0}
 .phone{
- width:390px;height:min(844px,calc(100vh - 145px));min-height:620px;
+ width:406px;height:860px;min-height:860px;flex:0 0 auto;
  position:relative;overflow:visible;padding:7px;
  border:2px solid #7f8984;border-radius:54px;
  background:linear-gradient(135deg,#f4f6f5 0%,#59635e 7%,#171c19 13%,#090d0b 88%,#77817b 96%,#e8ece9 100%);
  box-shadow:0 34px 80px rgba(10,35,23,.30),0 12px 25px rgba(10,35,23,.18),inset 0 0 0 1px #ffffff75;
 }
 .phone:before{
- content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);
- width:13px;height:13px;border-radius:50%;z-index:25;pointer-events:none;
- background:radial-gradient(circle at 38% 35%,#283c46 0 18%,#080c10 42%,#020405 68%);
- border:2px solid #252b29;box-shadow:0 0 0 2px #0a0d0c,0 0 0 3px #707a74;
+ content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);
+ width:112px;height:30px;border-radius:22px;z-index:25;pointer-events:none;
+ background:linear-gradient(180deg,#020303,#090d0c 70%,#111816);
+ box-shadow:inset 0 1px 2px #000,0 0 0 1px #252b28;
 }
 .phone:after{
- content:"";position:absolute;right:-5px;top:145px;width:4px;height:76px;
- border-radius:0 4px 4px 0;background:linear-gradient(90deg,#343c37,#a6afa9,#343c37);
- box-shadow:-394px 34px 0 -0.5px #626c66,-394px 82px 0 -0.5px #626c66;
+ content:"";position:absolute;right:-5px;top:175px;width:4px;height:86px;
+ border-radius:0 4px 4px 0;background:linear-gradient(90deg,#343c37,#b5beb8,#343c37);
+ box-shadow:-411px -62px 0 -0.5px #747e78,-411px -20px 0 -0.5px #747e78,-411px 24px 0 -0.5px #747e78;
  pointer-events:none;
 }
 .phone-screen{
- width:100%;height:100%;border:0;border-radius:43px;background:white;
+ width:390px;height:844px;min-width:390px;min-height:844px;border:0;border-radius:43px;background:white;
  display:block;overflow:auto;position:relative;z-index:1;
  box-shadow:inset 0 0 0 1px #00000012;
 }
 .phone-status{
- position:absolute;top:11px;left:25px;right:25px;height:22px;z-index:26;
+ position:absolute;top:13px;left:25px;right:25px;height:22px;z-index:26;
  display:flex;justify-content:space-between;align-items:center;
- color:#173d30;font-size:10px;font-weight:800;pointer-events:none;
- padding:0 3px;
+ color:#17251d;font-size:11px;font-weight:800;pointer-events:none;
+ padding:0 5px;
 }
 .phone-status .right{letter-spacing:1px}
 .phone-home{
  position:absolute;bottom:12px;left:50%;transform:translateX(-50%);
- width:105px;height:4px;background:#111;border-radius:10px;z-index:27;
+ width:112px;height:5px;background:#111;border-radius:10px;z-index:27;
  pointer-events:none;box-shadow:0 0 0 1px #ffffff50;
 }
 .preview-caption{font-size:11px;color:#75867b;text-align:center}
@@ -55,7 +55,7 @@ html,body{margin:0;min-height:100%;font-family:Inter,system-ui,-apple-system,Seg
  .preview-heading,.preview-caption,.preview-actions{display:none}
  .phone{width:100vw;height:100dvh;min-height:0;padding:0;border:0;border-radius:0;background:#fff;box-shadow:none}
  .phone:before,.phone:after,.phone-home,.phone-status{display:none}
- .phone-screen{border-radius:0;box-shadow:none}
+ .phone-screen{width:100vw;height:100dvh;min-width:100vw;min-height:100dvh;border-radius:0;box-shadow:none}
 }
 </style>
 </head>
@@ -63,7 +63,7 @@ html,body{margin:0;min-height:100%;font-family:Inter,system-ui,-apple-system,Seg
 <div class="preview-stage">
  <div class="preview-heading"><h1>Diabetes Reversal Lifestyle Institute</h1><p>Mobile app prototype · Android / iPhone screen preview</p></div>
  <div class="phone" id="phone">
-  <div class="phone-status"><span>9:41</span><span class="right">● ● ●  ▰</span></div>
+  <div class="phone-status"><span>9:41</span><span class="right">▮▮▮  Wi‑Fi  ▰</span></div>
   <iframe class="phone-screen" title="Diabetes Reversal mobile app" srcdoc="&lt;!DOCTYPE html&gt;
 &lt;html lang=&quot;en&quot;&gt;
 &lt;head&gt;
